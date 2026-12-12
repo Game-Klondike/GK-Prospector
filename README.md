@@ -2,7 +2,7 @@
 
 **Українською.** Програма для Windows — помічник сайтів Ігрового Клондайку: читає збереження ваших ігор (лише читає, нічого в них не
 змінює) і ставить позначки прогресу на сайті у вашому браузері. Зараз підтримується S.T.A.L.K.E.R. 2
-(сайт [Zone Companion](https://stalker2.gameklondike.pp.ua)); інші ігри Клондайку додаватимуться.
+(сайт [Супутник сталкера](https://stalker2.gameklondike.pp.ua)); інші ігри Клондайку додаватимуться.
 Працює тільки на вашому комп'ютері й нічого не надсилає на сервери.
 
 **Завантажити:** [Releases](../../releases/latest) → `GK-Prospector.exe`. Запустіть його й натисніть «Встановити й підключити».
@@ -10,7 +10,7 @@
 `%LOCALAPPDATA%\GK-Prospector`.
 
 **English.** A Windows helper for Game Klondike sites: it reads your game saves (read only, never changes them) and ticks
-your progress on the site in your browser. Supported now: S.T.A.L.K.E.R. 2 ([Zone Companion](https://stalker2.gameklondike.pp.ua));
+your progress on the site in your browser. Supported now: S.T.A.L.K.E.R. 2 ([Stalker's Companion](https://stalker2.gameklondike.pp.ua));
 more Klondike games will follow. It runs only on your computer and sends nothing to any server.
 
 **Download:** [Releases](../../releases/latest) → `GK-Prospector.exe`. Run it and press «Встановити й підключити» (Install and
